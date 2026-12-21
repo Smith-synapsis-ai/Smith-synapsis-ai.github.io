@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://smith-synapsis-ai.github.io/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p001-purl-playground/sitemap.xml
+Sitemap: https://smith-synapsis-ai.github.io/lab-p004-rocrate-validate/sitemap.xml
