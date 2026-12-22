@@ -11,3 +11,4 @@ Sitemap: https://smith-synapsis-ai.github.io/lab-p009-ts7-tool-bench/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p010-mtc-bench/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p012-crates-versions-2027/sitemap.xml
+Sitemap: https://smith-synapsis-ai.github.io/lab-p013-usgs-waterservices-2027/sitemap.xml
