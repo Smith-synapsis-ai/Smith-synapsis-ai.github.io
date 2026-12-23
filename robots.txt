@@ -16,3 +16,4 @@ Sitemap: https://smith-synapsis-ai.github.io/lab-p014-hubspot-oauth-v1-2027/site
 Sitemap: https://smith-synapsis-ai.github.io/lab-p015-confluence-v1-gone/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p016-prt-policy-scope/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p017-vagrant-boxes-2027/sitemap.xml
+Sitemap: https://smith-synapsis-ai.github.io/lab-p018-do-i-need-to-act/sitemap.xml
