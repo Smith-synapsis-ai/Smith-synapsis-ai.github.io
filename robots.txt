@@ -13,3 +13,4 @@ Sitemap: https://smith-synapsis-ai.github.io/lab-p011-pods-after-trunk/sitemap.x
 Sitemap: https://smith-synapsis-ai.github.io/lab-p012-crates-versions-2027/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p013-usgs-waterservices-2027/sitemap.xml
 Sitemap: https://smith-synapsis-ai.github.io/lab-p014-hubspot-oauth-v1-2027/sitemap.xml
+Sitemap: https://smith-synapsis-ai.github.io/lab-p015-confluence-v1-gone/sitemap.xml
